@@ -12,7 +12,7 @@ Climate Designers Japanの共創ウェブプロジェクト。デザイナーに
 
 - `public/`：配信するHTML・CSS・JavaScript・画像
 - `wrangler.jsonc`：Cloudflare Workersの静的配信・プレビュー設定
-- [本番ページ](https://hajimari.toshi-otsuka.workers.dev/)
+- [本番ページ](https://hajimari.climate-designers-jp.workers.dev/)
 
 初回の個別試作は `public/experiments/<識別名とテーマ>/index.html` などに置きます。サイト全体のテーマや構成は参加者で決めます。
 
