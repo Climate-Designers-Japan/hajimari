@@ -5,7 +5,7 @@
 Climate Designers Japanの共創ウェブプロジェクト。参加者がデザイナー向けの気候の学びをつくり、制作過程も学びの機会とする。テーマ・サイト構成は参加者と決める。
 
 - リポジトリ: https://github.com/Climate-Designers-Japan/hajimari
-- 本番: https://hajimari.toshi-otsuka.workers.dev/
+- 本番: https://hajimari.climate-designers-jp.workers.dev/
 - 現在は `public/` をCloudflare Workersで配信する静的サイト。
 - `wrangler.jsonc` の `name`、`assets`、`previews` は配信基盤の設定。
 
