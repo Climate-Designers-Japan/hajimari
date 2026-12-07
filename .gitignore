@@ -1,0 +1,16 @@
+# Local dependencies and Cloudflare files
+node_modules/
+.wrangler/
+
+# Credentials and local environment values
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
